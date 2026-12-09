@@ -8,7 +8,7 @@ const people =[
 ];
 
 const container = document.querySelector('main');
-const input = document.querySelector("input");
+const input = document.querySelector('input');
 const filter = document.querySelector('#school_select');
 
 printPers(people);
